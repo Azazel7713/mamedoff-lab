@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@300;400;500;600;700&family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-primary text-secondary font-body;
+    cursor: none;
+  }
+  
+  * {
+    @apply border-secondary/20;
+  }
+}
+
+@layer components {
+  .custom-cursor {
+    @apply fixed w-6 h-6 bg-secondary rounded-full pointer-events-none z-50 mix-blend-difference;
+    transition: transform 0.1s ease;
+  }
+  
+  .hero-text {
+    @apply text-hero font-display font-black leading-none;
+    text-shadow: 0 0 30px rgba(255, 255, 255, 0.3);
+  }
+  
+  .section-title {
+    @apply text-subtitle font-display font-bold mb-8;
+  }
+  
+  .btn-primary {
+    @apply px-8 py-4 border-2 border-secondary text-secondary font-medium transition-all duration-300 hover:bg-secondary hover:text-primary;
+  }
+  
+  .card-hover {
+    @apply transition-all duration-300 hover:scale-105 hover:shadow-2xl;
+  }
+  
+  .text-gradient {
+    @apply bg-gradient-to-r from-secondary to-light-gray bg-clip-text text-transparent;
+  }
+}
+
+@layer utilities {
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+  
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+}
